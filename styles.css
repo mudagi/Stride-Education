@@ -1,0 +1,243 @@
+/* Original responsive layout for SIT774 draft concept. */
+:root{
+--ink:#172b37;
+--teal:#176b69;
+--mint:#def2e9;
+--warm:#fffaf1;
+--gold:#eeae4a;
+--line:#d4e2dc}
+
+*{
+box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+color:var(--ink);
+background:var(--warm);
+line-height:1.6}
+a{
+color:var(--teal)}
+.skip{
+position:absolute;
+left:-9999px}
+.skip:focus{
+left:10px;
+top:10px;
+background:white;
+padding:8px;
+z-index:10}
+.wrap{
+max-width:1110px;
+padding:0 24px;
+margin:auto}
+.band{
+background:var(--teal);
+color:white;
+font-size:13px;
+padding:7px 0}
+.band a{
+color:white}
+.nav{
+background:white;
+border-bottom:1px solid var(--line)}
+.nav .wrap{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:36px;
+min-height:78px}
+.logo{
+font-size:23px;
+font-weight:800;
+letter-spacing:-1px;
+text-decoration:none;
+color:var(--ink);
+white-space:nowrap}
+.logo span{
+color:var(--teal)}
+nav{
+display:flex;
+gap:21px;
+flex-wrap:wrap}
+nav a{
+text-decoration:none;
+font-size:15px;
+font-weight:700;
+padding:9px 2px}
+nav a[aria-current=page]{
+color:#af6120;
+border-bottom:3px solid var(--gold)}
+h1,h2,h3{
+line-height:1.16;
+letter-spacing:-.025em}
+h1{
+font-size:clamp(35px,5vw,57px);
+margin:12px 0 18px}
+h2{
+font-size:32px;
+margin:0 0 13px}
+h3{
+font-size:21px;
+margin:0 0 9px}
+.eyebrow{
+color:var(--teal);
+text-transform:uppercase;
+letter-spacing:.15em;
+font-weight:bold;
+font-size:12px}
+.hero{
+padding:63px 0 45px}
+.hero-grid{
+display:grid;
+grid-template-columns:1fr 1.03fr;
+gap:45px;
+align-items:center}
+.hero img{
+width:100%;
+height:390px;
+object-fit:cover;
+border-radius:22px}
+.lead{
+font-size:19px;
+color:#465a62;
+max-width:590px}
+.btn{
+display:inline-block;
+background:var(--teal);
+border:2px solid var(--teal);
+border-radius:9px;
+color:white;
+padding:11px 20px;
+font-weight:bold;
+text-decoration:none;
+cursor:pointer}
+.btn.secondary{
+background:transparent;
+color:var(--teal)}
+.actions{
+display:flex;
+flex-wrap:wrap;
+gap:13px;
+margin-top:24px}
+.section{
+padding:52px 0}
+.section.alt{
+background:#f0f6ef}
+.grid3{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px}
+.card{
+background:white;
+border:1px solid var(--line);
+border-radius:14px;
+padding:26px;
+box-shadow:0 3px 12px #25493a0a}
+.pill{
+display:inline-block;
+border-radius:30px;
+background:var(--mint);
+font-size:12px;
+font-weight:700;
+color:var(--teal);
+padding:5px 11px;
+margin-bottom:12px}
+.pagehead{
+padding:52px 0 28px;
+background:#e4f3ed}
+.pagehead p{
+max-width:760px}
+.block{
+margin-bottom:26px}
+.muted{
+color:#60727a}
+.two{
+display:grid;
+grid-template-columns:1.15fr .85fr;
+gap:40px}
+.callout{
+background:#fff1d6;
+border-left:5px solid var(--gold);
+border-radius:8px;
+padding:18px 22px}
+.searchbox{
+display:flex;
+gap:10px;
+margin:25px 0}
+.searchbox input{
+flex:1}
+.form input,.form select,.form textarea,.searchbox input{
+padding:12px;
+border:1px solid #a4bdb6;
+border-radius:7px;
+font:inherit;
+width:100%;
+background:white}
+.form label{
+display:block;
+font-weight:bold;
+margin:12px 0 5px}
+.form textarea{
+min-height:128px}
+.error{
+color:#a52c2c;
+font-size:14px;
+min-height:21px}
+.notice{
+padding:12px;
+margin:12px 0;
+background:#fff1d6;
+border-radius:7px}
+.mapbox{
+background:#e3eeea;
+border:1px dashed #7faaa2;
+padding:46px 22px;
+text-align:center;
+border-radius:12px}
+.footer{
+background:#183c40;
+color:#e7f5ed;
+padding:38px 0;
+font-size:14px}
+.footer a{
+color:#d5f7ec}
+.foot-grid{
+display:flex;
+justify-content:space-between;
+gap:35px;
+flex-wrap:wrap}
+.kicker{
+border-top:1px solid #5a7e7e;
+padding-top:18px;
+margin-top:22px;
+color:#cee0dc;
+font-size:12px}
+table{
+border-collapse:collapse;
+width:100%;
+background:white}
+td,th{
+border:1px solid #c9d8d1;
+text-align:left;
+padding:13px}
+th{
+background:#e5f0eb}
+ul{
+padding-left:23px}
+@media(max-width:780px){
+.hero-grid,.two,.grid3{
+grid-template-columns:1fr}
+.hero img{
+height:270px}
+nav{
+gap:12px}
+.nav .wrap{
+display:block;
+padding-top:14px;
+padding-bottom:14px}
+.hero{
+padding-top:36px}
+.section{
+padding:34px 0}
+}
+
