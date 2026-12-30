@@ -1,295 +1,70 @@
 <!DOCTYPE html>
 <html lang="en-AU">
-
 <head>
-    <meta charset="utf-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1">
-
-    <title>Contact | Stride Pathways</title>
-
-    <meta name="description"
-          content="Contact Stride Pathways for information about educational programmes and student wellbeing.">
-
-    <link href="styles.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Stride Pathways</title>
+  <meta name="description" content="Contact the Stride Pathways student website concept about educational programmes and wellbeing.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    :root{--navy:#143d70;--border:#b8cce0;--ink:#17263a}
+    *{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;background:#fff}a{color:var(--navy)}
+    .skip{position:absolute;left:-9999px}.skip:focus{left:10px;top:10px;background:white;padding:10px;z-index:10}
+    .band{background:#eaf1f8;text-align:center;padding:11px 16px;font-size:.85rem}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+    .home-header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 0}
+    .home-logo{display:inline-block;padding:12px 18px;border:2px solid var(--border);font-size:1.6rem;font-weight:800;line-height:1.05;text-decoration:none}.home-logo span{display:block;font-weight:400}
+    .home-search{display:flex;gap:7px;align-items:center}.home-search label{font-weight:bold}.home-search input{padding:11px;border:1px solid #8ca8c5;border-radius:5px;min-width:230px}
+    .btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;border:0;border-radius:5px;padding:12px 18px;font-weight:700;cursor:pointer}
+    .navlinks{display:flex;background:var(--navy);border-radius:5px;overflow:hidden}.navlinks a{flex:1;color:#fff;text-align:center;text-decoration:none;padding:15px 8px;font-weight:700;border-right:1px solid #8ba9c8}.navlinks a[aria-current]{background:#3378bf}.navlinks a:hover,.btn:hover{filter:brightness(1.13)}
+    .page-intro{margin-top:15px;padding:30px;background:linear-gradient(120deg,#d8e8f8,#f0f6fc);border:1px solid var(--border);border-radius:6px}.page-intro h1{font-size:2.4rem;margin:8px 0}.eyebrow{color:#285d8d;font-weight:bold;text-transform:uppercase;letter-spacing:.07em;font-size:.82rem}.lead{font-size:1.1rem;line-height:1.6}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:25px 0}.panel{border:1px solid var(--border);border-radius:7px;background:#f7fbff;padding:24px}.panel h2{margin-top:0}.panel p{line-height:1.6}.panel h3{margin-bottom:5px}.mapbox{border:1px solid #adc4dc;background:#eaf3fb;padding:15px;border-radius:5px}.note{font-size:.9rem;color:#4a5968}
+    .footer{background:#e9f0f7;margin-top:20px;padding:24px 0;border-top:2px solid var(--border)}.foot-grid{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot-grid strong{font-size:1.2rem}.kicker{border-top:1px solid #b4c5d7;margin-top:18px;padding-top:12px;font-size:.8rem}
+    @media(max-width:720px){.home-header{align-items:stretch;flex-direction:column}.home-search{flex-wrap:wrap}.home-search input{min-width:0;flex:1}.navlinks{flex-wrap:wrap}.navlinks a{flex:1 1 33%}.contact-grid{grid-template-columns:1fr}}
+  </style>
 </head>
-
 <body>
-
-    <!-- Accessibility link -->
-    <a class="skip" href="#main">
-        Skip to main content
-    </a>
-
-    <!-- Top information banner -->
-    <div class="band">
-        <div class="wrap">
-            Deakin SIT774 student prototype |
-            An original concept inspired by school wellbeing,
-            not an official Stride Education website
-        </div>
+  <a class="skip" href="#main">Skip to main content</a>
+  <div class="band">Deakin SIT774 student prototype | An original concept inspired by school wellbeing, not an official Stride Education website</div>
+  <header class="wrap">
+    <div class="home-header">
+      <a class="home-logo" href="index.html">stride<span>pathways.</span></a>
+      <form class="home-search" action="programmes.html" method="get" role="search">
+        <label for="site-search">Search</label>
+        <input id="site-search" name="q" type="search" placeholder="Search programmes" aria-label="Search programmes">
+        <button class="btn" type="submit">Search</button>
+      </form>
     </div>
-
-    <!-- Navigation -->
-    <header class="nav">
-        <div class="wrap">
-
-            <a class="logo" href="index.html">
-                stride
-                <span>pathways</span>.
-            </a>
-
-            <nav aria-label="Main navigation">
-
-                <a href="index.html">Home</a>
-
-                <a href="about.html">About</a>
-
-                <a href="programmes.html">Programmes</a>
-
-                <a href="resources.html">Resources</a>
-
-                <a aria-current="page"
-                   href="contact.html">
-                    Contact
-                </a>
-
-            </nav>
-
-        </div>
-    </header>
-
-
-    <!-- Main content -->
-    <main id="main">
-
-        <!-- Page heading -->
-        <div class="pagehead">
-            <div class="wrap">
-
-                <div class="eyebrow">
-                    Get in touch
-                </div>
-
-                <h1>Contact Us</h1>
-
-                <p class="lead">
-                    Have a question about our educational
-                    programmes or learning resources?
-                    We welcome your enquiries.
-                </p>
-
-            </div>
-        </div>
-
-
-        <!-- Contact section -->
-        <section class="section">
-
-            <div class="wrap two">
-
-                <!-- Enquiry form section -->
-                <div>
-
-                    <h2>Enquiry Form</h2>
-
-                    <div class="form">
-
-                        <p>
-                            Interested in Stride Pathways
-                            programmes?
-                            Please use our online enquiry form
-                            to submit your question.
-                        </p>
-
-                        <a class="btn"
-                           href="https://stride-enquiries-backend.onrender.com/contact.html">
-
-                            Submit an Enquiry
-
-                        </a>
-
-                        <p>
-                            <small>
-                                This link opens our online
-                                enquiry form.
-                                Please use test information
-                                while this academic prototype
-                                is being developed.
-                            </small>
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Contact information -->
-                <aside>
-
-                    <h2>Contact Information</h2>
-
-                    <p>
-                        You can find our contact details below.
-                    </p>
-
-
-                    <!-- Postal address -->
-                    <h3>Postal Address</h3>
-
-                    <p>
-                        112 Elizabeth Street<br>
-                        Richmond, VIC 3213<br>
-                        Australia
-                    </p>
-
-
-                    <!-- Telephone -->
-                    <h3>Phone Number</h3>
-
-                    <p>
-                        <a href="tel:+61432948068">
-                            0432 948 068
-                        </a>
-                    </p>
-
-
-                    <!-- Email -->
-                    <h3>Email Address</h3>
-
-                    <p>
-                        <a href="mailto:niyonmukizawilly123@gmail.com">
-                            niyonmukizawilly123@gmail.com
-                        </a>
-                    </p>
-
-
-                    <!-- Opening hours -->
-                    <h3>Opening Hours</h3>
-
-                    <p>
-                        Monday to Friday: To be confirmed
-                        <br>
-                        Saturday: To be confirmed
-                        <br>
-                        Sunday: To be confirmed
-                    </p>
-
-
-                    <!-- Location map -->
-                    <h3>Our Location</h3>
-
-                    <div class="mapbox">
-
-                        <p>
-                            112 Elizabeth Street,
-                            Richmond, Victoria
-                        </p>
-
-                        <a href="https://www.google.com/maps/search/?api=1&amp;query=112+Elizabeth+Street+Richmond+Victoria"
-                           target="_blank"
-                           rel="noopener noreferrer">
-
-                            View Location on Google Maps
-
-                        </a>
-
-                    </div>
-
-                    <p>
-                        <small>
-                            Academic website prototype.
-                            Contact details are provided
-                            for the student project and
-                            do not represent the official
-                            Stride Education organisation.
-                        </small>
-                    </p>
-
-                </aside>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="footer">
-
-        <div class="wrap">
-
-            <div class="foot-grid">
-
-                <div>
-
-                    <strong>
-                        stridepathways.
-                    </strong>
-
-                    <p>
-                        Learning together.
-                        Growing with confidence.
-                    </p>
-
-                </div>
-
-
-                <div>
-
-                    <strong>Explore</strong>
-
-                    <p>
-
-                        <a href="programmes.html">
-                            Programmes
-                        </a>
-
-                        &middot;
-
-                        <a href="resources.html">
-                            Resources
-                        </a>
-
-                        &middot;
-
-                        <a href="contact.html">
-                            Enquire
-                        </a>
-
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <div class="kicker">
-
-                Independent academic design exercise.
-                Concept programme names and service
-                details are illustrative.
-
-                Topic research:
-
-                <a href="https://stride.org.au/">
-                    Stride Education
-                </a>.
-
-                Classroom visual generated with
-                Microsoft Copilot.
-
-            </div>
-
-        </div>
-
-    </footer>
-
-
-    <!-- JavaScript -->
-    <script src="script.js"></script>
-
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="programmes.html">Programmes</a><a href="resources.html">Resources</a><a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="page-intro">
+      <div class="eyebrow">Get in touch</div>
+      <h1>Contact Us</h1>
+      <p class="lead">Have a question about our educational programmes or learning resources? We welcome your enquiries.</p>
+    </section>
+    <section class="contact-grid" aria-label="Enquiry and contact information">
+      <div class="panel">
+        <h2>Enquiry Form</h2>
+        <p>Interested in Stride Pathways programmes? Use our online enquiry form to submit your question.</p>
+        <p><a class="btn" href="https://stride-enquiries-backend.onrender.com/contact.html">Submit an Enquiry</a></p>
+        <p class="note">This opens the working form hosted on Render. Please use fictional test details while the academic prototype is being developed.</p>
+      </div>
+      <aside class="panel">
+        <h2>Contact Information</h2>
+        <p>Contact details supplied for this student project. They do not represent the official Stride Education organisation.</p>
+        <h3>Postal Address</h3><p>112 Elizabeth Street<br>Richmond, VIC 3213<br>Australia</p>
+        <h3>Phone Number</h3><p><a href="tel:+61432948068">0432 948 068</a></p>
+        <h3>Email Address</h3><p><a href="mailto:niyonmukizawilly123@gmail.com">niyonmukizawilly123@gmail.com</a></p>
+        <h3>Opening Hours</h3><p>Monday to Friday: To be confirmed<br>Saturday: To be confirmed<br>Sunday: To be confirmed</p>
+        <h3>Our Location</h3>
+        <div class="mapbox"><p>112 Elizabeth Street, Richmond, Victoria</p><a href="https://www.google.com/maps/search/?api=1&amp;query=112+Elizabeth+Street+Richmond+Victoria" target="_blank" rel="noopener noreferrer">View Location on Google Maps</a></div>
+        <p class="note">Please verify the address and postcode before publishing.</p>
+      </aside>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><div class="foot-grid"><div><strong>stridepathways.</strong><p>Learning together. Growing with confidence.</p></div><div><strong>Explore</strong><p><a href="programmes.html">Programmes</a> &middot; <a href="resources.html">Resources</a> &middot; <a href="contact.html">Enquire</a></p></div></div><div class="kicker">Independent academic design exercise. Concept programme names and service details are illustrative. Topic research: <a href="https://stride.org.au/">Stride Education</a>. Classroom visual generated with Microsoft Copilot.</div></div></footer>
+  <script src="script.js"></script>
 </body>
 </html>
